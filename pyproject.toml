@@ -1,0 +1,27 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "faiss-cpu>=1.14.3",
+    "langchain>=1.3.14",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.5.3",
+    "langchain-groq>=1.1.3",
+    "langchain-openai>=1.4.1",
+    "langchain-text-splitters>=1.1.2",
+    "langgraph>=1.2.10",
+    "pageindex>=0.2.8",
+    "pymupdf>=1.28.0",
+    "pypdf>=6.14.2",
+    "python-dotenv>=1.2.2",
+    "sentence-transformers>=5.6.1",
+    "streamlit>=1.47.0",
+    "typesense>=2.0.0",
+    "docx2txt>=0.9",
+    "unstructured>=0.18.0",
+    "openpyxl>=3.1.5",
+]
